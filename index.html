@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NRN Management Hub</title>
+<style>
+  :root{
+    --bg:#0f1115; --card:#1a1d24; --card-hover:#222631;
+    --text:#e7e9ee; --muted:#9aa0ac; --border:#2a2f3a;
+    --accent:#5b8cff; --radius:14px;
+  }
+  @media (prefers-color-scheme: light){
+    :root{ --bg:#f4f6fa; --card:#ffffff; --card-hover:#f0f3fa;
+      --text:#1a1d24; --muted:#5c6470; --border:#e3e7ee; --accent:#2f6bff; }
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    background:var(--bg);color:var(--text);
+    min-height:100vh;padding:28px 16px 48px;line-height:1.4;
+  }
+  .wrap{max-width:860px;margin:0 auto}
+  header{margin-bottom:24px}
+  h1{font-size:1.55rem;font-weight:700;letter-spacing:-.02em}
+  header p{color:var(--muted);font-size:.9rem;margin-top:4px}
+  .section{margin-top:26px}
+  .section-title{
+    font-size:.72rem;font-weight:700;text-transform:uppercase;
+    letter-spacing:.08em;color:var(--muted);margin-bottom:10px;padding-left:2px;
+  }
+  .grid{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}
+  a.card{
+    display:flex;align-items:center;gap:12px;text-decoration:none;color:inherit;
+    background:var(--card);border:1px solid var(--border);border-radius:var(--radius);
+    padding:13px 15px;transition:background .15s,transform .15s,border-color .15s;
+  }
+  a.card:hover{background:var(--card-hover);transform:translateY(-2px);border-color:var(--accent)}
+  .ico{
+    width:38px;height:38px;flex:0 0 38px;border-radius:10px;
+    display:grid;place-items:center;font-size:1.05rem;font-weight:700;color:#fff;
+  }
+  .meta{min-width:0}
+  .meta .name{font-weight:600;font-size:.92rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .meta .desc{color:var(--muted);font-size:.76rem;margin-top:1px}
+  footer{margin-top:34px;text-align:center;color:var(--muted);font-size:.75rem}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>NRN Management Hub</h1>
+    <p>Pusat akses cepat. Tiap tim buka bagiannya masing-masing.</p>
+  </header>
+
+  <div class="section">
+    <div class="section-title">🔒 BOD — Board of Directors</div>
+    <div class="grid">
+      <a class="card" href="https://nrntimotius.github.io/nrn-dashboard/" target="_blank" rel="noopener">
+        <span class="ico" style="background:#233a2c">📈</span>
+        <span class="meta"><span class="name">NRN Dashboard</span><span class="desc">Overview semua brand · perlu password</span></span>
+      </a>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">👥 Brand Team — Tools &amp; Reports</div>
+    <div class="grid">
+      <a class="card" href="https://nrntimotius.github.io/nrn-inquiry-form/" target="_blank" rel="noopener">
+        <span class="ico" style="background:#22a06b">📝</span>
+        <span class="meta"><span class="name">Inquiry Form</span><span class="desc">Input inquiry · login per brand</span></span>
+      </a>
+      <a class="card" href="https://nrntimotius.github.io/nrn-monthly-report/" target="_blank" rel="noopener">
+        <span class="ico" style="background:#9c6bff">📊</span>
+        <span class="meta"><span class="name">Monthly Report</span><span class="desc">Laporan sosmed bulanan</span></span>
+      </a>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">📋 Brand Team — Trello Boards</div>
+    <div class="grid">
+      <a class="card" href="https://trello.com/b/ptb2p0Fe/revolt-industry-management-board" target="_blank" rel="noopener">
+        <span class="ico" style="background:#0079bf">R</span>
+        <span class="meta"><span class="name">Revolt Industry</span><span class="desc">Management board</span></span>
+      </a>
+      <a class="card" href="https://trello.com/b/aM7nDxIJ/radja-leather-management-board" target="_blank" rel="noopener">
+        <span class="ico" style="background:#b04632">R</span>
+        <span class="meta"><span class="name">Radja Leather</span><span class="desc">Management board</span></span>
+      </a>
+      <a class="card" href="https://trello.com/b/yvsmpTJh/winddam-id-management-board" target="_blank" rel="noopener">
+        <span class="ico" style="background:#519839">W</span>
+        <span class="meta"><span class="name">Winddam ID</span><span class="desc">Management board</span></span>
+      </a>
+      <a class="card" href="https://trello.com/b/xoQjuDcK/rove-gifts-management-board" target="_blank" rel="noopener">
+        <span class="ico" style="background:#cd5a91">R</span>
+        <span class="meta"><span class="name">Rove Gifts</span><span class="desc">Management board</span></span>
+      </a>
+      <a class="card" href="https://trello.com/b/x9L5A2f0/board-nrn-management-board" target="_blank" rel="noopener">
+        <span class="ico" style="background:#f2961c">N</span>
+        <span class="meta"><span class="name">NRN Board</span><span class="desc">Management board</span></span>
+      </a>
+    </div>
+  </div>
+
+  <footer>NRN Management Hub · diperbarui 25 Jun 2026</footer>
+</div>
+</body>
+</html>
